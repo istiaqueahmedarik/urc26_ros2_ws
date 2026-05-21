@@ -1,0 +1,14 @@
+digraph G {
+"odom" -> "zed_camera_link"[label=" Broadcaster: default_authority\nAverage rate: 15.216\nBuffer length: 3.483\nMost recent transform: 1769922795.226323\nOldest transform: 1769922791.743087\n"];
+"zed_camera_link" -> "base_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"map" -> "odom"[label=" Broadcaster: default_authority\nAverage rate: 15.216\nBuffer length: 3.483\nMost recent transform: 1769922795.226323\nOldest transform: 1769922791.743087\n"];
+"zed_camera_link" -> "zed_camera_center"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"zed_camera_center" -> "zed_left_camera_frame"[label=" Broadcaster: default_authority\nAverage rate: 15.216\nBuffer length: 3.483\nMost recent transform: 1769922795.293331\nOldest transform: 1769922791.810269\n"];
+"zed_left_camera_frame" -> "zed_left_camera_frame_optical"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"zed_camera_center" -> "zed_right_camera_frame"[label=" Broadcaster: default_authority\nAverage rate: 15.21\nBuffer length: 3.55\nMost recent transform: 1769922795.293331\nOldest transform: 1769922791.743087\n"];
+"zed_right_camera_frame" -> "zed_right_camera_frame_optical"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1769922795.4166255"[ shape=plaintext ] ;
+}->"map";
+}

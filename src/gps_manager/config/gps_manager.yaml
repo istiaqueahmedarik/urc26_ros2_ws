@@ -1,0 +1,9 @@
+/gps_converter_node:
+  ros__parameters:
+    start_lat: 23.837701697119773
+    start_lon: 90.35928646267514
+    start_alt: 0.0
+    start_heading: 0.0
+    odom_topic: "/zed/zed_node/odom"
+    heading_topic: "/mavros/global_position/compass_hdg"
+    publish_topic: "/converted_gps"

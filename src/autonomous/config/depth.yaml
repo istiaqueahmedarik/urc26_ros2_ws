@@ -1,0 +1,6 @@
+depthimage_to_laserscan:
+  ros__parameters:
+    output_frame: base_link
+    range_min: 0.3
+    range_max: 6.0
+    scan_height: 10
